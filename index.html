@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shino Kishimoto | Portfolio — 人の困りごとを、仕組みで解決する。</title>
+  <meta name="description" content="岸本詩乃のポートフォリオ。HCI・UI/UX・システム開発を学びながら、人の困りごとを仕組みで解決するものづくりに取り組んでいます。">
+
+  <!-- Fonts: 見出し用の明朝 + 本文用のゴシック + 欧文 -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;600;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============================================================
+     NAVIGATION（上部固定）
+============================================================ -->
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a href="#hero" class="nav__logo">
+      <span class="nav__logo-mark">S.K</span>
+      <span class="nav__logo-text">Shino Kishimoto</span>
+    </a>
+
+    <nav class="nav__menu" id="navMenu" aria-label="メインナビゲーション">
+      <a href="#about">About</a>
+      <a href="#philosophy">Philosophy</a>
+      <a href="#strengths">Strengths</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#timeline">Timeline</a>
+      <a href="#contact" class="nav__cta">Contact</a>
+    </nav>
+
+    <button class="nav__toggle" id="navToggle" aria-label="メニューを開く" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ============================================================
+     1. HERO
+============================================================ -->
+<section class="hero" id="hero">
+  <!-- 背景の巨大アウトライン文字（装飾） -->
+  <div class="hero__bg-text" aria-hidden="true">SHINO</div>
+
+  <div class="hero__inner">
+    <div class="hero__content">
+      <p class="hero__eyebrow reveal"><span class="dot"></span>PORTFOLIO — SHINO KISHIMOTO</p>
+
+      <!-- メインコピー：ロゴ的タイポグラフィ -->
+      <h1 class="hero__title">
+        <span class="hero__title-line reveal">人の<em>困りごと</em>を、</span>
+        <span class="hero__title-line reveal delay-1"><em class="accent">仕組み</em>で解決する。</span>
+      </h1>
+
+      <p class="hero__sub reveal delay-2">Problem&nbsp;Finder <span class="x">×</span> System&nbsp;Designer</p>
+
+      <p class="hero__desc reveal delay-3">
+        HCI、UI/UX、システム開発を学びながら、利用者の声を聞き、<br class="pc-only">
+        課題を仕組みとして解決するものづくりに取り組んでいます。
+      </p>
+
+      <div class="hero__buttons reveal delay-4">
+        <a href="#projects" class="btn btn--primary">View Projects<span class="btn__arrow">→</span></a>
+        <a href="#contact" class="btn btn--ghost">Contact</a>
+      </div>
+    </div>
+
+    <!-- プロフィール写真プレースホルダー -->
+    <div class="hero__visual reveal delay-2">
+      <p class="hero__vertical" aria-hidden="true">岸本 詩乃 — Shino Kishimoto</p>
+      <figure class="ph ph--portrait hero__photo">
+  <img src="images/profile.jpg" alt="岸本詩乃のプロフィール写真">
+</figure>
+      <span class="hero__ring" aria-hidden="true"></span>
+      <span class="hero__chip" aria-hidden="true">Meiji Univ. FMS</span>
+    </div>
+  </div>
+
+  <a href="#about" class="hero__scroll" aria-label="下へスクロール">
+    <span>SCROLL</span><span class="hero__scroll-line"></span>
+  </a>
+</section>
+
+<!-- ============================================================
+     2. ABOUT
+============================================================ -->
+<section class="section about" id="about">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="section-head__en">01 — About</p>
+      <h2 class="section-head__ja">About Me</h2>
+    </div>
+
+    <div class="about__grid">
+      <div class="about__text reveal">
+        <p>
+          明治大学 総合数理学部 先端メディアサイエンス学科
+        </p>
+        <p>
+          現在は、HCIやメディア表現、プログラミング、UI/UX、システム開発を学んでいます。
+          </p>
+        </p>
+        <p>
+          人と会話すること、人を喜ばせること、そして誰かの困りごとを仕組みで解決することが好きです。
+        </p>
+        <p>
+          将来はSE、ITコンサルタント、DX推進、プロジェクトマネージャーなど、利用者や顧客と直接関わりながら課題解決に取り組む仕事に関心があります。
+        </p>
+      </div>
+
+      <div class="about__side reveal delay-2">
+        <!-- スナップ写真プレースホルダー -->
+        <figure class="ph ph--landscape">
+  <img src="images/about.jpg" alt="制作や活動の様子">
+</figure>
+
+        <h3 class="about__personality-title">Personality</h3>
+        <ul class="about__personality">
+          <li>明るい</li>
+          <li>人懐っこい</li>
+          <li>社交的</li>
+          <li>慎重</li>
+          <li>真面目</li>
+          <li>利用者目線</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     3. PHILOSOPHY
+============================================================ -->
+<section class="section philosophy" id="philosophy">
+  <div class="container">
+    <div class="section-head section-head--light reveal">
+      <p class="section-head__en">02 — Philosophy</p>
+      <h2 class="section-head__ja">Philosophy</h2>
+    </div>
+
+    <p class="philosophy__statement reveal">
+      人が困っていることを見つけ、<br>
+      <span class="philosophy__accent">誰でも使える仕組み</span>に変える。
+    </p>
+
+    <div class="philosophy__body reveal delay-2">
+      <p>
+        私のものづくりの軸は、技術を見せることではなく、人の行動や体験を少し良くすることです。
+      </p>
+      <p>
+        勤怠管理の自動化、新人教育の仕組み化、日本酒の味覚インターフェース、起床を促す通知作品など、分野は違っても共通しているのは「人がもっと快適になる仕組みを作る」という考え方です。
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     4. STRENGTHS
+============================================================ -->
+<section class="section strengths" id="strengths">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="section-head__en">03 — Strengths</p>
+      <h2 class="section-head__ja">Strengths</h2>
+    </div>
+
+    <div class="strengths__grid">
+      <article class="strength-card reveal">
+        <span class="strength-card__num">01</span>
+        <h3>課題発見力</h3>
+        <p>違和感から本質的な課題を見つけます。</p>
+        <p class="strength-card__example">例：勤怠表の日付ミス、新人が辞める理由、日本酒を直感的に調整する難しさ</p>
+      </article>
+
+      <article class="strength-card reveal delay-1">
+        <span class="strength-card__num">02</span>
+        <h3>仕組み化する力</h3>
+        <p>一時的な改善ではなく、継続して使える形に落とし込みます。</p>
+        <p class="strength-card__example">例：GAS自動化、更新ボタン、LINE共有、写真付きマニュアル</p>
+      </article>
+
+      <article class="strength-card reveal delay-2">
+        <span class="strength-card__num">03</span>
+        <h3>利用者視点</h3>
+        <p>技術的に動くだけでなく、非エンジニアでも使えるか、保守できるか、継続運用できるかを考えます。</p>
+      </article>
+
+      <article class="strength-card reveal delay-3">
+        <span class="strength-card__num">04</span>
+        <h3>人を巻き込む力</h3>
+        <p>ヒアリング、提案、ミーティング、サークル運営などを通じて、周囲と協力しながら改善を進めます。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     5. SKILLS
+============================================================ -->
+<section class="section skills" id="skills">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="section-head__en">04 — Skills</p>
+      <h2 class="section-head__ja">Skills</h2>
+    </div>
+
+    <div class="skills__grid">
+      <div class="skills__group reveal">
+        <h3>Programming</h3>
+        <ul class="tags">
+          <li>Python</li><li>Java</li><li>JavaScript</li><li>Google Apps Script</li>
+          <li>C#</li><li>Processing</li><li>Arduino</li><li>HTML</li><li>CSS</li><li>SQL Basic</li>
+        </ul>
+      </div>
+
+      <div class="skills__group reveal delay-1">
+        <h3>Development</h3>
+        <ul class="tags">
+          <li>Unity</li><li>Firebase</li><li>GitHub</li><li>Google Workspace</li>
+          <li>Slack API</li><li>BLE</li><li>Google Spreadsheet API</li><li>Google Drive API</li>
+        </ul>
+      </div>
+
+      <div class="skills__group reveal delay-2">
+        <h3>AI</h3>
+        <ul class="tags">
+          <li>ChatGPT</li><li>Claude</li><li>Gemini</li><li>GitHub Copilot</li>
+          <li>Generative AI Assisted Development</li>
+        </ul>
+      </div>
+
+      <div class="skills__group reveal delay-3">
+        <h3>Design</h3>
+        <ul class="tags">
+          <li>Figma</li><li>Fusion360</li><li>UI Design</li><li>Web Design</li>
+          <li>Typography</li><li>Prototyping</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     6. FEATURED PROJECTS
+     各カード：概要のみ表示 → 「詳しく見る」で詳細を開閉
+============================================================ -->
+<section class="section projects" id="projects">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="section-head__en">05 — Featured Projects</p>
+      <h2 class="section-head__ja">Featured Projects</h2>
+    </div>
+
+    <div class="projects__list">
+
+      <!-- ── Project 1: SAKE ── -->
+      <article class="project-card reveal">
+        <div class="project-card__summary">
+         <figure class="ph ph--project">
+  <img src="images/project-sake.jpg" alt="SAKE 日本酒味覚インターフェース">
+</figure>
+          <div class="project-card__info">
+            <p class="project-card__num">Project 01</p>
+            <h3 class="project-card__title">SAKE｜日本酒味覚インターフェース</h3>
+            <p class="project-card__desc">甘口・辛口をスライダーで調整し、日本酒の味覚印象を変化させるHCI研究。</p>
+            <ul class="tags tags--sm">
+              <li>HCI</li><li>Taste Interface</li><li>Unity</li><li>BLE</li><li>Arduino</li><li>Research</li>
+            </ul>
+            <button class="project-card__toggle" aria-expanded="false">
+              <span class="toggle-text">詳しく見る</span><span class="toggle-icon">+</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="project-card__detail">
+          <div class="project-card__detail-inner">
+            <dl>
+              <div><dt>Overview</dt><dd>甘口・辛口をスライダーで調整し、日本酒の味覚印象を変化させるHCI研究。</dd></div>
+              <div><dt>Background</dt><dd>日本酒の味は言語化が難しく、初心者には「甘口」「辛口」の違いを直感的に理解しづらい。</dd></div>
+              <div><dt>My Role</dt><dd>研究設計、味覚提示システム構想、UI設計、ポンプ制御、BLE通信、実験計画。</dd></div>
+              <div><dt>Process</dt><dd>甘口・辛口という分かりやすい軸に絞り、味覚溶液を加えることで印象を変化させる仕組みを設計。</dd></div>
+              <div><dt>Technology</dt><dd>Unity、Arduino / M5StickC、BLE通信、ポンプ制御、味覚提示、HCI。</dd></div>
+              <div><dt>Outcome</dt><dd>EC2026での発表を目指して開発・評価準備中。</dd></div>
+              <div class="wide"><dt>Learning</dt><dd>人の感覚を扱うシステムでは、技術だけでなく、言葉・UI・体験設計が重要だと学んだ。</dd></div>
+            </dl>
+          </div>
+        </div>
+      </article>
+
+      <!-- ── Project 2: 勤怠・経費管理自動化システム ── -->
+      <article class="project-card reveal">
+        <div class="project-card__summary">
+          <figure class="ph ph--project">
+            <!-- 画像を入れる場合：<img src="images/project-dx.jpg" alt="勤怠・経費管理自動化システム"> を追加 -->
+            <figcaption class="ph__label">Project&nbsp;Image</figcaption>
+          </figure>
+          <div class="project-card__info">
+            <p class="project-card__num">Project 02</p>
+            <h3 class="project-card__title">勤怠・経費管理自動化システム</h3>
+            <p class="project-card__desc">人材紹介会社の長期インターンで、約18人分の勤怠・経費管理を自動化した社内DXシステム。</p>
+            <ul class="tags tags--sm">
+              <li>GAS</li><li>Google Workspace</li><li>Slack API</li><li>Automation</li><li>DX</li>
+            </ul>
+            <button class="project-card__toggle" aria-expanded="false">
+              <span class="toggle-text">詳しく見る</span><span class="toggle-icon">+</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="project-card__detail">
+          <div class="project-card__detail-inner">
+            <dl>
+              <div><dt>Overview</dt><dd>人材紹介会社の長期インターンで、約18人分の勤怠・経費管理を自動化した社内DXシステム。</dd></div>
+              <div><dt>Background</dt><dd>管理部が毎月、勤怠表作成、個人シート作成、Slack案内、未入力者確認を手作業で行っていた。</dd></div>
+              <div><dt>My Role</dt><dd>課題発見、管理部ヒアリング、要件整理、GAS実装、Slack連携、テスト、運用改善。</dd></div>
+              <div><dt>Process</dt><dd>勤怠表の日付ミスから手作業の存在に気づき、自動化を提案。導入後は途中入社者が反映されない問題に対し、更新ボタンを追加し、非エンジニアでも運用できる形に改善した。</dd></div>
+              <div><dt>Technology</dt><dd>Google Apps Script、Googleスプレッドシート、Google Drive、Slack Webhook / Bot、Google Workspace、生成AI。</dd></div>
+              <div><dt>Outcome</dt><dd>約18人分の勤怠・経費管理シートを毎月自動生成し、未入力者確認・Slackリマインド・管理者報告も自動化。インターン終了後も継続運用されている。</dd></div>
+              <div class="wide"><dt>Learning</dt><dd>技術的に動くだけでは不十分で、利用者が継続して使える仕組みにすることが重要だと学んだ。特に、属人化を防ぐ設計の大切さを実感した。</dd></div>
+            </dl>
+          </div>
+        </div>
+      </article>
+
+      <!-- ── Project 3: MEInator ── -->
+      <article class="project-card reveal">
+        <div class="project-card__summary">
+         <!-- Project 03: MEInator -->
+<figure class="ph ph--project">
+  <img src="images/meinator.jpg" alt="MEInator 明治大学の学部を当てるAkinator風作品">
+</figure>
+          <div class="project-card__info">
+            <p class="project-card__num">Project 03</p>
+            <h3 class="project-card__title">MEInator</h3>
+            <p class="project-card__desc">質問に答えるだけで明治大学の学部を言い当てる、Akinator風のインタラクティブ作品。</p>
+            <ul class="tags tags--sm">
+              <li>Java</li><li>Interactive</li><li>Logic</li><li>UI</li>
+            </ul>
+            <button class="project-card__toggle" aria-expanded="false">
+              <span class="toggle-text">詳しく見る</span><span class="toggle-icon">+</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="project-card__detail">
+          <div class="project-card__detail-inner">
+            <dl>
+              <div><dt>Overview</dt><dd>質問に答えるだけで明治大学の学部を言い当てる、Akinator風のインタラクティブ作品。</dd></div>
+              <div><dt>Background</dt><dd>大学入学後初めての制作として、身近なテーマで誰でも楽しめる作品を作りたかった。</dd></div>
+              <div><dt>My Role</dt><dd>企画、質問設計、条件分岐設計、実装。</dd></div>
+              <div><dt>Process</dt><dd>キャンパスや学部ごとの特徴を整理し、質問によって候補を絞り込む流れを設計した。</dd></div>
+              <div><dt>Technology</dt><dd>Java、条件分岐、UI設計。</dd></div>
+              <div><dt>Outcome</dt><dd>大学入学後初制作として、遊びながら学部を当てる体験を形にした。</dd></div>
+              <div class="wide"><dt>Learning</dt><dd>ユーザーが答えやすい質問設計と、情報を段階的に絞り込むロジックの面白さを学んだ。</dd></div>
+            </dl>
+          </div>
+        </div>
+      </article>
+
+      <!-- ── Project 4: The One Stroke ── -->
+      <article class="project-card reveal">
+        <div class="project-card__summary">
+         <!-- Project 04: The One Stroke -->
+<figure class="ph ph--project ph--video">
+  <video class="video-onestroke" src="videos/onestroke.MOV" poster="images/project-onestroke.jpg" controls playsinline preload="metadata"></video>
+</figure>
+          <div class="project-card__info">
+            <p class="project-card__num">Project 04</p>
+            <h3 class="project-card__title">The One Stroke</h3>
+            <p class="project-card__desc">マカロニえんぴつの「然らば」に合わせ、一筆書きで恋をする男女を表現したコマ撮りアニメーション。</p>
+            <ul class="tags tags--sm">
+              <li>Animation</li><li>Video</li><li>Drawing</li><li>Storytelling</li>
+            </ul>
+            <button class="project-card__toggle" aria-expanded="false">
+              <span class="toggle-text">詳しく見る</span><span class="toggle-icon">+</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="project-card__detail">
+          <div class="project-card__detail-inner">
+            <dl>
+              <div><dt>Overview</dt><dd>マカロニえんぴつの「然らば」に合わせ、一筆書きで恋をする男女を表現したコマ撮りアニメーション。</dd></div>
+              <div><dt>Background</dt><dd>一本の線や糸で、絡み合う恋心を視覚的に表現したかった。</dd></div>
+              <div><dt>My Role</dt><dd>企画、絵コンテ、作画、撮影、編集。</dd></div>
+              <div><dt>Process</dt><dd>約200枚の絵を描き、線のつながりが自然に見えるように構成した。</dd></div>
+              <div><dt>Technology</dt><dd>手描きアニメーション、コマ撮り、映像編集。</dd></div>
+              <div><dt>Outcome</dt><dd>一筆書きの表現で、音楽と感情を結びつけた映像作品を制作した。</dd></div>
+              <div class="wide"><dt>Learning</dt><dd>動きそのものだけでなく、線・間・音楽の同期によって感情を表現できると学んだ。</dd></div>
+            </dl>
+          </div>
+        </div>
+      </article>
+
+      <!-- ── Project 5: iOSスクリーンショットUI再実装 ── -->
+      <article class="project-card reveal">
+        <div class="project-card__summary">
+         <!-- Project 05: iOSスクリーンショットUI再実装 -->
+<figure class="ph ph--project ph--video">
+  <video
+    class="video-ios"
+    src="videos/ios-screenshot-ui.mov"
+    poster="images/project-ios.jpg"
+    controls
+    playsinline
+    preload="metadata">
+  </video>
+</figure>
+          <div class="project-card__info">
+            <p class="project-card__num">Project 05</p>
+            <h3 class="project-card__title">iOSスクリーンショットUI再実装</h3>
+            <p class="project-card__desc">iPhoneでスクリーンショットを撮った時のアニメーションをProcessingで再現した作品。</p>
+            <ul class="tags tags--sm">
+              <li>Processing</li><li>UI Motion</li><li>Interaction</li><li>Reproduction</li>
+            </ul>
+            <button class="project-card__toggle" aria-expanded="false">
+              <span class="toggle-text">詳しく見る</span><span class="toggle-icon">+</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="project-card__detail">
+          <div class="project-card__detail-inner">
+            <dl>
+              <div><dt>Overview</dt><dd>iPhoneでスクリーンショットを撮った時のアニメーションをProcessingで再現した作品。</dd></div>
+              <div><dt>Background</dt><dd>普段何気なく見ているUIの動きが、どのようなタイミングやフェードで構成されているかに興味を持った。</dd></div>
+              <div><dt>My Role</dt><dd>観察、動きの分解、タイミング設計、実装。</dd></div>
+              <div><dt>Process</dt><dd>スクリーンショット時の縮小、フェード、表示位置、遷移タイミングを分析し、Processingで再現した。</dd></div>
+              <div><dt>Technology</dt><dd>Processing、アニメーション設計、UI観察。</dd></div>
+              <div><dt>Outcome</dt><dd>iOSの既存インタラクションを再実装し、動きやフェードのタイミングを再現した。</dd></div>
+              <div class="wide"><dt>Learning</dt><dd>自然に感じるUIは、細かい時間設計や視覚変化の積み重ねで作られていると学んだ。</dd></div>
+            </dl>
+          </div>
+        </div>
+      </article>
+
+      <!-- ── Project 6: Wake Notice ── -->
+      <article class="project-card reveal">
+        <div class="project-card__summary">
+          <!-- Project 06: Wake Notice -->
+<figure class="ph ph--project">
+  <img src="images/project-wake.jpg" alt="Wake Notice 通知型の実験作品">
+</figure>
+          <div class="project-card__info">
+            <p class="project-card__num">Project 06</p>
+            <h3 class="project-card__title">Wake Notice</h3>
+            <p class="project-card__desc">朝、気になる通知が来ていたら二度寝を防げるのではないか、という発想から作った通知型の実験作品。</p>
+            <ul class="tags tags--sm">
+              <li>UI</li><li>Notification</li><li>Behavior Design</li><li>Prototype</li>
+            </ul>
+            <button class="project-card__toggle" aria-expanded="false">
+              <span class="toggle-text">詳しく見る</span><span class="toggle-icon">+</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="project-card__detail">
+          <div class="project-card__detail-inner">
+            <dl>
+              <div><dt>Overview</dt><dd>朝、気になる通知が来ていたら二度寝を防げるのではないか、という発想から作った通知型の実験作品。</dd></div>
+              <div><dt>Background</dt><dd>起きるべき時間に起きられない原因の一つに、起床直後の動機の弱さがあると考えた。</dd></div>
+              <div><dt>My Role</dt><dd>企画、通知文面設計、UI設計、実装。</dd></div>
+              <div><dt>Process</dt><dd>「誰から」「どんな言葉で」通知が届くと人が起きたくなるかに注目し、メッセージ風通知の見せ方を検討した。</dd></div>
+              <div><dt>Technology</dt><dd>UIデザイン、通知デザイン、プロトタイピング。</dd></div>
+              <div><dt>Outcome</dt><dd>通知の文面や見せ方を変えることで、起床行動を促す実験作品を制作した。</dd></div>
+              <div class="wide"><dt>Learning</dt><dd>人の行動を変えるには、機能だけでなく、言葉・タイミング・相手性の設計が重要だと学んだ。</dd></div>
+            </dl>
+          </div>
+        </div>
+      </article>
+
+      <!-- ── Project 7: Key Nest ── -->
+      <article class="project-card reveal">
+        <div class="project-card__summary">
+          <!-- Project 07: Key Nest -->
+<figure class="ph ph--project">
+  <img class="img-keynest" src="images/KeyNest.png" alt="Key Nest スマートキーラック">
+</figure>
+          <div class="project-card__info">
+            <p class="project-card__num">Project 07</p>
+            <h3 class="project-card__title">Key Nest</h3>
+            <p class="project-card__desc">鍵を置く・取るという日常行動から、家族の在宅状況を共有するスマートキーラック。</p>
+            <ul class="tags tags--sm">
+              <li>IoT</li><li>Firebase</li><li>Sensor</li><li>Fusion360</li><li>UX</li>
+            </ul>
+            <button class="project-card__toggle" aria-expanded="false">
+              <span class="toggle-text">詳しく見る</span><span class="toggle-icon">+</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="project-card__detail">
+          <div class="project-card__detail-inner">
+            <dl>
+              <div><dt>Overview</dt><dd>鍵を置く・取るという日常行動から、家族の在宅状況を共有するスマートキーラック。</dd></div>
+              <div><dt>Background</dt><dd>家族の在宅状況を確認するために、わざわざ連絡するのは少し面倒。日常行動の中で自然に共有できる仕組みを作りたかった。</dd></div>
+              <div><dt>My Role</dt><dd>企画、筐体設計、センサー実装、データ連携、プロトタイプ制作。</dd></div>
+              <div><dt>Process</dt><dd>鍵を置く・取る動作を圧力センサーで検知し、Firebaseで在宅・外出状況をリアルタイムに可視化する仕組みを設計した。</dd></div>
+              <div><dt>Technology</dt><dd>GAS、Firebase、圧力センサー、Fusion360、プロトタイピング。</dd></div>
+              <div><dt>Outcome</dt><dd>家族の在宅状況をリアルタイムに共有できるスマートキーラックを制作した。</dd></div>
+              <div class="wide"><dt>Learning</dt><dd>新しい行動を増やすより、既存の日常行動に仕組みを埋め込む方が自然なUXになると学んだ。</dd></div>
+            </dl>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     7. EXPERIENCE
+============================================================ -->
+<section class="section experience" id="experience">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="section-head__en">06 — Experience</p>
+      <h2 class="section-head__ja">Experience</h2>
+    </div>
+
+    <div class="experience__grid">
+      <article class="exp-card reveal">
+        <p class="exp-card__label">長期インターン</p>
+        <h3>社内DX</h3>
+        <p class="exp-card__summary">人材紹介会社の事業推進部で、社内業務の効率化・自動化を担当。</p>
+        <p class="exp-card__body">
+          他部署の業務をヒアリングし、現在の手順を整理し、自動化できる部分と人が確認すべき部分を切り分けながら、GASやSlack連携を用いた業務改善に取り組んだ。
+        </p>
+        <div class="exp-card__result">
+          <span class="exp-card__result-label">成果</span>
+          <p>約18人分の勤怠・経費管理業務を自動化し、システムは現在も運用されている。</p>
+        </div>
+      </article>
+
+      <article class="exp-card reveal delay-1">
+        <p class="exp-card__label">アルバイト</p>
+        <h3>岡持ち・新人教育</h3>
+        <p class="exp-card__summary">海鮮居酒屋で、接客、魚の提案販売、新人教育改善を担当。</p>
+        <p class="exp-card__body">
+          岡持ちでは約200種類の魚について学び、お客様の好みや人数に合わせて調理法や日本酒を提案した。新人教育では、教育内容のばらつきや共有不足を課題と捉え、LINE共有、写真付きマニュアル、定期ミーティングを通じて教育を仕組み化した。
+        </p>
+        <div class="exp-card__result">
+          <span class="exp-card__result-label">成果</span>
+          <p>繁忙期売上を通常約75万円から最高96万円まで伸ばした。新人定着人数を14人中4人から15人中8人へ改善した。</p>
+        </div>
+      </article>
+
+      <article class="exp-card reveal delay-2">
+        <p class="exp-card__label">明大祭サークル</p>
+        <h3>場内警備責任者</h3>
+        <p class="exp-card__summary">明大祭でトークショーなどを企画・運営するサークルに所属し、会場内警備責任者を担当。</p>
+        <p class="exp-card__body">
+          芸能人トークショーの運営において、当日の導線、リスク、スタッフ配置、マニュアル作成、リハーサルなどを担当。
+        </p>
+        <div class="exp-card__result">
+          <span class="exp-card__result-label">成果</span>
+          <p>多くの来場者が集まるイベントを安全に実施するため、学生主体の運営を支えた。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     8. MY TIMELINE（縦型タイムライン）
+============================================================ -->
+<section class="section timeline" id="timeline">
+  <div class="container container--narrow">
+    <div class="section-head reveal">
+      <p class="section-head__en">07 — My Timeline</p>
+      <h2 class="section-head__ja">My Timeline</h2>
+    </div>
+
+    <ol class="timeline__list">
+      <li class="timeline__item reveal">
+        <span class="timeline__year">2006</span>
+        <p>岸本家の長女として生まれる。</p>
+      </li>
+      <li class="timeline__item reveal">
+        <span class="timeline__year">2010–2021</span>
+        <p>新体操を習う。週5で練習し、東京都7位を経験。</p>
+      </li>
+      <li class="timeline__item reveal">
+        <span class="timeline__year">2018–2021</span>
+        <p>中学生時代、美術・技術家庭科・書道の分野で作品が推薦され、計6点の作品を区の代表として展示会に出品。中学卒業時に東京都から産業技術生徒として表彰を受ける。</p>
+      </li>
+      <li class="timeline__item reveal">
+        <span class="timeline__year">2021–2024</span>
+        <p>高校で全国大会常連のダンス部に入部。ほぼ毎日部活に取り組み、家でも自主練を続けた。この頃からデザインに興味を持ち、部活のTシャツや自主公演のパンフレットを作成。</p>
+      </li>
+      <li class="timeline__item reveal">
+        <span class="timeline__year">2024/03–</span>
+        <p>海鮮居酒屋でアルバイトを開始。お客様と密に会話し、接客、魚の提案販売、新人教育を担当。</p>
+      </li>
+      <li class="timeline__item reveal">
+        <span class="timeline__year">2024/04–</span>
+        <p>明治大学に入学。明大祭でトークショーなどを企画・運営するサークルに入る。現在も活動中。</p>
+      </li>
+      <li class="timeline__item reveal">
+        <span class="timeline__year">2025/04–</span>
+        <p>2年生ゼミで小林研究室に配属。ブレインスケッチから日常の悩みを解決するものを制作。</p>
+      </li>
+      <li class="timeline__item reveal">
+        <span class="timeline__year">2025/10</span>
+        <p>普通運転免許を取得。</p>
+      </li>
+      <li class="timeline__item reveal">
+        <span class="timeline__year">2025/12</span>
+        <p>TOEIC IPテスト 840点。</p>
+      </li>
+      <li class="timeline__item reveal">
+        <span class="timeline__year">2026–</span>
+        <p>3年生から宮下研究室に配属。</p>
+          <p></p>日本酒味覚インターフェース「SAKE」の研究に取り組み、EC2026での発表を目指す。</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============================================================
+     9. FUTURE INTERESTS
+============================================================ -->
+<section class="section future" id="future">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="section-head__en">08 — Future Interests</p>
+      <h2 class="section-head__ja">Future Interests</h2>
+    </div>
+
+    <div class="future__grid">
+      <article class="future-card reveal">
+        <h3>触覚インターフェース</h3>
+        <p>言葉の意味やニュアンスを、触覚として体験できる構造物に興味があります。</p>
+      </article>
+      <article class="future-card reveal delay-1">
+        <h3>タイポグラフィと立体表現</h3>
+        <p>平面と立体を行き来する文字表現、判読性が変化する立体文字に関心があります。</p>
+      </article>
+      <article class="future-card reveal delay-2">
+        <h3>インクルーシブデザイン</h3>
+        <p>点字と視覚文字を一体化したBraille Neueのように、複数の人が同じ情報を共有できるデザインに興味があります。</p>
+      </article>
+      <article class="future-card reveal delay-3">
+        <h3>言葉を触る研究</h3>
+        <p>「ぷにぷに」「ガチガチ」などの擬態語を、文字の形・素材・触感で表現する研究を構想しています。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     10. LIFE / FAVORITES
+============================================================ -->
+<section class="section life" id="life">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="section-head__en">09 — Life &amp; Favorites</p>
+      <h2 class="section-head__ja">Life &amp; Favorites</h2>
+    </div>
+
+    <div class="life__grid">
+     <article class="life-card reveal">
+  <span class="life-card__icon" aria-hidden="true">
+    <img src="images/life-music.jpg" alt="">
+  </span>
+  <h3>音楽</h3>
+  <p>ロックバンドが好きで、ライブやフェスに行くことが好きです。</p>
+</article>
+      <article class="life-card reveal delay-1">
+  <span class="life-card__icon" aria-hidden="true">
+    <img src="images/life-sake.png" alt="">
+  </span>
+  <h3>日本酒</h3>
+  <p>日本酒が好きで、研究テーマにもつながっています。</p>
+</article>
+      <article class="life-card reveal delay-2">
+  <span class="life-card__icon" aria-hidden="true">
+    <img src="images/life-travel.jpg" alt="">
+  </span>
+  <h3>旅行</h3>
+  <p>長期休みには旅行に行くことが好きです。</p>
+</article>
+     <article class="life-card reveal delay-3">
+  <span class="life-card__icon" aria-hidden="true">
+    <img src="images/life-food.jpg" alt="">
+  </span>
+  <h3>ご飯</h3>
+  <p>美味しいご飯を食べることが好きです。</p>
+</article>
+      <article class="life-card reveal delay-4">
+  <span class="life-card__icon" aria-hidden="true">
+    <img src="images/life-design.png" alt="">
+  </span>
+  <h3>デザイン</h3>
+  <p>Webデザイン、UIデザイン、作字に興味があります。</p>
+</article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     11. CONTACT
+============================================================ -->
+<section class="section contact" id="contact">
+  <div class="container container--narrow">
+    <div class="section-head section-head--light section-head--center reveal">
+      <p class="section-head__en">10 — Contact</p>
+      <h2 class="section-head__ja">Contact</h2>
+    </div>
+
+    <p class="contact__lead reveal">
+      研究、制作、インターン、就職活動に関するご連絡はこちらからお願いします。
+    </p>
+
+    <div class="contact__list reveal delay-2">
+      <!-- Email：href と表示テキストを後で書き換えてください -->
+      <a class="contact__item" href="mailto:">
+        <span class="contact__label">Email</span>
+        <span class="contact__value">shinokishi.0112@gmail.com</span>
+      </a>
+    <!-- GitHub -->
+<a class="contact__item" href="https://github.com/Shino-Kishimoto/Shino-Kishimoto.github.io" target="_blank" rel="noopener noreferrer">
+  <span class="contact__label">GitHub</span>
+  <span class="contact__value">Shino-Kishimoto.github.io</span>
+</a>
+      <!-- <a class="contact__item" href="#hero">
+        <span class="contact__label">Portfolio</span>
+        <span class="contact__value">このサイト</span>
+      </a> -->
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     FOOTER
+============================================================ -->
+<footer class="footer">
+  <p class="footer__name">Shino Kishimoto</p>
+  <p class="footer__copy">&copy; <span id="year">2026</span> Shino Kishimoto. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
